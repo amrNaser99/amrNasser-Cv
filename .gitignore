@@ -1,0 +1,19 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local configuration
+.env*
+
+# Generated deliverables and recoverable backups
+/outputs/
+/work/
+
+# Legacy framework caches (not used by this static site)
+/node_modules/
+/.next/
+/.vinext/
+/.wrangler/
+/dist/
