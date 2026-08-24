@@ -9,6 +9,8 @@ Thumbs.db
 
 # Generated deliverables and recoverable backups
 /outputs/
+/output/
+/tmp/
 /work/
 
 # Legacy framework caches (not used by this static site)
