@@ -137,6 +137,10 @@ h1 em, .section-heading h2 em, .contact-inner h2 em { color: var(--lime); font-f
 .app-brand-aljazira img { transform: scale(1.08); }
 .app-card h3 { position: relative; max-width: 88%; margin: 34px 0 15px; font-size: clamp(36px, 4vw, 55px); line-height: .95; letter-spacing: -.055em; }
 .app-card > p { position: relative; max-width: 560px; margin: 0; color: #b5bab1; font-size: 15px; line-height: 1.6; }
+.project-link { position: relative; width: fit-content; margin-top: 16px; padding-bottom: 4px; border-bottom: 1px solid color-mix(in srgb, var(--accent) 48%, transparent); color: var(--accent); font: 800 10px "SFMono-Regular", Consolas, monospace; letter-spacing: .035em; text-transform: uppercase; transition: color .2s ease, border-color .2s ease; }
+.project-link span { display: inline-block; margin-left: 5px; transition: transform .2s ease; }
+.project-link:hover, .project-link:focus-visible { border-color: var(--white); color: var(--white); }
+.project-link:hover span, .project-link:focus-visible span { transform: translate(3px, -3px); }
 .tech-list { position: relative; display: flex; flex-wrap: wrap; gap: 7px; margin: 24px 0 30px; padding: 0; list-style: none; }
 .tech-list li { padding: 8px 10px; border: 1px solid #41463f; border-radius: 999px; color: #bdc2b9; font: 700 9px "SFMono-Regular", Consolas, monospace; }
 .app-result { position: relative; margin-top: auto; padding-top: 18px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; }
@@ -153,6 +157,10 @@ h1 em, .section-heading h2 em, .contact-inner h2 em { color: var(--lime); font-f
 .timeline-date { color: #8a673f; font-size: 10px; font-weight: 750; }
 .timeline-item h3 { margin: 0 0 5px; font-size: 22px; letter-spacing: -.03em; }
 .timeline-item div p { margin: 0; color: #686c65; }
+.company-link { color: inherit; text-decoration: underline; text-decoration-color: rgba(138,103,63,.42); text-underline-offset: 4px; transition: color .2s ease, text-decoration-color .2s ease; }
+.company-link span { display: inline-block; font-size: .8em; transition: transform .2s ease; }
+.company-link:hover, .company-link:focus-visible { color: #8a673f; text-decoration-color: #8a673f; }
+.company-link:hover span, .company-link:focus-visible span { transform: translate(2px, -2px); }
 .timeline-copy { color: #565b53; font-size: 14px; line-height: 1.55; }
 
 .stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
