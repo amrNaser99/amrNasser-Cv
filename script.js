@@ -5,6 +5,7 @@ const appCards = [...document.querySelectorAll('.app-card')];
 const visibleCount = document.querySelector('#visible-count');
 const activeCategory = document.querySelector('#active-category');
 const yearElement = document.querySelector('#current-year');
+const menuLabel = menuButton?.querySelector('.sr-only');
 
 const categoryNames = {
   all: 'All categories',
@@ -14,17 +15,28 @@ const categoryNames = {
   academic: 'Academic & Learning',
 };
 
+const setMenuOpen = (isOpen) => {
+  menuButton?.setAttribute('aria-expanded', String(isOpen));
+  navigation?.classList.toggle('is-open', isOpen);
+  if (menuLabel) menuLabel.textContent = isOpen ? 'Close navigation' : 'Open navigation';
+};
+
 menuButton?.addEventListener('click', () => {
-  const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!isOpen));
-  navigation?.classList.toggle('is-open', !isOpen);
+  setMenuOpen(menuButton.getAttribute('aria-expanded') !== 'true');
 });
 
 navigation?.querySelectorAll('a').forEach((link) => {
   link.addEventListener('click', () => {
-    menuButton?.setAttribute('aria-expanded', 'false');
-    navigation.classList.remove('is-open');
+    setMenuOpen(false);
   });
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') setMenuOpen(false);
+});
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 720) setMenuOpen(false);
 });
 
 filterButtons.forEach((button) => {
