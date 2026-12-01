@@ -3,326 +3,294 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#070a12" />
+    <meta name="theme-color" content="#180d10" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="Portfolio of Amr Nasser El-Sayed, a Flutter developer building production mobile, kiosk, commerce, enterprise and field applications." />
-    <title>Amr Nasser — Flutter & Mobile Developer</title>
+    <meta name="description" content="Amr Nasser El-Sayed, a Flutter Engineer in Cairo building production mobile apps and self-service kiosks with offline workflows, payments, and hardware integrations." />
+    <title>Amr Nasser — Flutter Engineer</title>
     <link rel="icon" href="assets/favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <div class="scroll-progress" aria-hidden="true"></div>
 
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Amr Nasser homepage">
-        <span class="brand-monogram" aria-hidden="true"><i>A</i><i>N</i></span>
-        <span class="brand-name"><strong>AMR NASSER</strong><small>FLUTTER ENGINEER</small></span>
-      </a>
+      <div class="shell header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-monogram" aria-hidden="true">AN</span>
+          <span>Amr Nasser</span>
+        </a>
 
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
-      </button>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>
+          Menu
+        </button>
 
-      <nav id="primary-nav" aria-label="Primary navigation">
-        <a href="#apps">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#stack">Capabilities</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <a class="header-cta" href="mailto:amrrNaserr@gmail.com">Let&apos;s talk <span>↗</span></a>
+        <nav id="primary-nav" aria-label="Primary navigation">
+          <a href="#apps">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#stack">Skills</a>
+          <a class="header-contact" href="#contact">Contact</a>
+        </nav>
+      </div>
     </header>
 
-    <main id="main-content">
-      <section class="hero shell" id="top">
-        <div class="hero-copy reveal">
-          <p class="micro-label"><span class="live-dot"></span> FLUTTER ENGINEER · CAIRO, EGYPT</p>
-          <h1>Flutter Engineer building <em>reliable products</em> for complex operations.</h1>
-          <p class="hero-summary">
-            I&apos;m <strong>Amr Nasser El-Sayed</strong>, a mobile engineer turning complex operations into dependable products—from self-service kiosks and payment flows to field tracking and offline-first sales tools.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#apps">View selected work <span>↓</span></a>
-            <a class="button button-secondary" href="assets/Amr-Nasser-El-Sayed-CV.pdf" download>Download résumé <span>↗</span></a>
+    <main id="main-content" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="shell hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow">Flutter Engineer <span aria-hidden="true">/</span> Cairo, Egypt</p>
+            <h1 id="hero-title">I build reliable <em>Flutter apps</em> for mobile and self‑service kiosks.</h1>
+            <p class="hero-summary">I’m Amr Nasser El-Sayed. I work on offline workflows, payment integrations, and the hardware that connects software to day-to-day operations.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#apps">View selected work</a>
+              <a class="button button-secondary" href="assets/Amr-Nasser-El-Sayed-CV.pdf" download>Download CV</a>
+            </div>
           </div>
-          <div class="hero-proof" aria-label="Career highlights">
-            <div><strong>4+</strong><span>Years of<br />experience</span></div>
-            <div><strong>14</strong><span>Products &amp;<br />learning builds</span></div>
-            <div><strong>02</strong><span>Android &amp;<br />Windows</span></div>
+
+          <div class="hero-portrait">
+            <img
+              src="assets/amr-nasser-portrait.webp"
+              srcset="assets/amr-nasser-portrait-small.webp 640w, assets/amr-nasser-portrait.webp 1120w"
+              sizes="(max-width: 37.5rem) calc(100vw - 2.5rem), (max-width: 53.75rem) 27.5rem, 30rem"
+              width="1120"
+              height="1400"
+              alt="Amr Nasser El-Sayed wearing glasses and a black jacket against a burgundy backdrop"
+              fetchpriority="high"
+            />
           </div>
-        </div>
-
-        <div class="hero-visual reveal">
-          <div class="portrait-halo" aria-hidden="true"></div>
-          <figure class="portrait-card">
-            <img src="assets/amr-portrait-hero-v2.png" alt="Amr Nasser El-Sayed in a formal black suit" fetchpriority="high" />
-            <figcaption>
-              <span>AMR NASSER</span>
-              <span>MOBILE / KIOSK / FLUTTER</span>
-            </figcaption>
-          </figure>
-          <div class="floating-note note-one"><span>01</span><strong>CLEAN ARCHITECTURE</strong></div>
-          <div class="floating-note note-two"><span>●</span> MOBILE + KIOSK</div>
-          <div class="hero-mark" aria-hidden="true">FL</div>
-        </div>
-
-        <div class="hero-footer">
-          <span>DISCOVERY · ARCHITECTURE · DELIVERY</span>
-          <span>SCROLL TO EXPLORE ↓</span>
         </div>
       </section>
 
-      <div class="ticker" aria-hidden="true">
-        <div>OFFLINE-FIRST <i>◆</i> PAYMENT INTEGRATION <i>◆</i> HARDWARE SDKs <i>◆</i> CLEAN ARCHITECTURE <i>◆</i> CI/CD <i>◆</i> PRODUCT OWNERSHIP</div>
-      </div>
-
-      <section class="apps-section shell" id="apps">
-        <header class="section-heading reveal">
-          <div class="section-label"><span>01</span> SELECTED WORK</div>
-          <h2>Products with<br /><em>real constraints.</em></h2>
-          <p>Commerce, field operations and enterprise software—each built around reliability, maintainability and a clear customer journey.</p>
+      <section class="work-section shell" id="apps" aria-labelledby="work-title">
+        <header class="section-heading">
+          <h2 id="work-title">Selected work</h2>
+          <p>Flutter projects across customer ordering, self-service kiosks, offline sales, and field operations.</p>
         </header>
 
-        <div class="filter-bar reveal" role="group" aria-label="Filter applications by category">
-          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>14</span></button>
-          <button class="filter-button" type="button" data-filter="commerce" aria-pressed="false">Commerce &amp; POS <span>4</span></button>
-          <button class="filter-button" type="button" data-filter="field" aria-pressed="false">Field ops <span>2</span></button>
-          <button class="filter-button" type="button" data-filter="enterprise" aria-pressed="false">Enterprise <span>4</span></button>
-          <button class="filter-button" type="button" data-filter="academic" aria-pressed="false">Learning builds <span>4</span></button>
-        </div>
-
-        <div class="app-toolbar reveal" aria-live="polite">
-          <p>Showing <strong id="visible-count">14</strong> applications</p>
-          <p id="active-category">All categories</p>
-        </div>
-
-        <div class="app-grid">
-          <article class="app-card app-card-featured accent-lime reveal" data-category="commerce">
-            <div class="app-number">01</div>
-            <div class="app-meta"><span>LOYALTY · ORDERING</span><span>2026</span></div>
-            <div class="app-brand app-brand-dark app-brand-wide app-brand-white"><img src="assets/app-logos/espressolab.png" alt="EspressoLab logo in white" /></div>
-            <h3>EspressoLab</h3>
-            <p>A polished customer app for ordering, vouchers, campaigns and delivery time slots with saved locations, secure storage and biometric sign-in.</p>
-            <ul class="tech-list"><li>Clean Architecture</li><li>BLoC</li><li>Maps & GPS</li><li>Biometrics</li></ul>
-            <div class="app-result"><span>FOCUS</span><strong>Premium customer journey</strong></div>
+        <div class="case-list">
+          <article class="case-study" id="espressolab">
+            <div class="case-visual case-visual-espressolab">
+              <div class="case-logo case-logo-light"><img src="assets/app-logos/espressolab.png" alt="" loading="lazy" decoding="async" /></div>
+            </div>
+            <div class="case-copy">
+              <p class="eyebrow">Mobile ordering · Loyalty</p>
+              <h3>EspressoLab</h3>
+              <p>A customer app for placing orders, scheduling deliveries, and redeeming rewards.</p>
+              <p>I built ordering and loyalty features including vouchers, campaigns, saved locations, and delivery time slots. I also worked on secure storage and biometric sign-in.</p>
+              <ul class="tech-list" aria-label="Technologies"><li>Flutter</li><li>Clean Architecture</li><li>BLoC</li><li>Maps</li><li>Biometrics</li></ul>
+            </div>
           </article>
 
-          <article class="app-card app-card-featured accent-violet reveal" data-category="commerce">
-            <div class="app-number">02</div>
-            <div class="app-meta"><span>KIOSK · FINTECH</span><span>2025—NOW</span></div>
-            <div class="app-brand app-brand-dark app-brand-wide"><img src="assets/app-logos/posmena.png" alt="POSMena logo" /></div>
-            <h3>POSMena Kiosk</h3>
-            <p>A multilingual self-service ordering kiosk with menu customization, smart upselling, contactless payments, instant KDS routing and ZATCA-compliant receipts.</p>
-            <a class="project-link" href="https://posmena.com/en/kiosk-pos" target="_blank" rel="noopener noreferrer" aria-label="View the official POSMena Kiosk project page">View official project <span aria-hidden="true">↗</span></a>
-            <ul class="tech-list"><li>Isar / SQLite</li><li>NearPay</li><li>ZATCA</li><li>Hardware SDKs</li></ul>
-            <div class="app-result"><span>ROLE</span><strong>Core Flutter Engineer</strong></div>
+          <article class="case-study" id="posmena">
+            <div class="case-visual case-visual-posmena">
+              <div class="case-logo"><img src="assets/app-logos/posmena.webp" alt="" loading="lazy" decoding="async" /></div>
+            </div>
+            <div class="case-copy">
+              <p class="eyebrow">Self-service point of sale · Android &amp; Windows</p>
+              <h3>POSMena Kiosk</h3>
+              <p>A multilingual ordering and payment kiosk. Core sales had to keep running during connectivity loss and work with the hardware on site.</p>
+              <p>I built offline sales and synchronization, integrated NearPay and kiosk peripherals, and implemented ZATCA-compliant invoicing and multilingual receipt printing.</p>
+              <ul class="tech-list" aria-label="Technologies"><li>Flutter</li><li>Isar / SQLite</li><li>NearPay</li><li>Hardware SDKs</li></ul>
+              <a class="text-link" href="https://posmena.com/en/kiosk-pos" target="_blank" rel="noopener noreferrer">View POSMena Kiosk</a>
+            </div>
           </article>
 
-          <article class="app-card accent-blue reveal" data-category="commerce">
-            <div class="app-number">03</div>
-            <div class="app-meta"><span>POS · SALES</span><span>2022—2024</span></div>
-            <div class="app-brand"><img src="assets/app-logos/cashy.png" alt="Cashy logo" /></div>
-            <h3>Cashy Mobile</h3>
-            <p>A mobile and desktop POS platform for streamlined checkout, real-time inventory, business reporting and multi-location sales operations.</p>
-            <a class="project-link" href="https://www.epicsyst.com/cashy-details.php" target="_blank" rel="noopener noreferrer" aria-label="View the official Cashy project page">View official project <span aria-hidden="true">↗</span></a>
-            <ul class="tech-list"><li>Offline SQLite</li><li>Background sync</li><li>QR scanner</li><li>PDF & thermal print</li></ul>
-            <div class="app-result"><span>FOCUS</span><strong>Offline sales</strong></div>
+          <article class="case-study" id="cashy">
+            <div class="case-visual case-visual-cashy">
+              <div class="case-logo case-logo-light"><img src="assets/app-logos/cashy.png" alt="" loading="lazy" decoding="async" /></div>
+            </div>
+            <div class="case-copy">
+              <p class="eyebrow">Offline sales · Mobile point of sale</p>
+              <h3>Cashy Mobile</h3>
+              <p>A mobile point-of-sale app for invoices, orders, returns, and customer statements. Field teams needed to record sales where connectivity was limited.</p>
+              <p>I implemented SQLite storage, background API synchronization, QR scanning, PDF generation, and thermal printing so teams could continue their sales workflows offline.</p>
+              <ul class="tech-list" aria-label="Technologies"><li>Flutter</li><li>SQLite</li><li>REST APIs</li><li>Thermal printing</li></ul>
+              <a class="text-link" href="https://www.epicsyst.com/products/cashy" target="_blank" rel="noopener noreferrer">View Cashy Mobile</a>
+            </div>
           </article>
 
-          <article class="app-card accent-orange reveal" data-category="commerce">
-            <div class="app-number">04</div>
-            <div class="app-meta"><span>SUPER APP · DELIVERY</span><span>2024—2025</span></div>
-            <div class="app-brand app-brand-talabaty app-brand-gold"><img src="assets/app-logos/talabaty.png" alt="Talabaty logo" /></div>
-            <h3>Talabaty</h3>
-            <p>A customer-and-store commerce ecosystem spanning food, grocery, pharmacy and parcel services with cart, wallet, payments, maps and live notifications.</p>
-            <ul class="tech-list"><li>Multi-vendor</li><li>Maps & GPS</li><li>Firebase</li><li>Payments</li></ul>
-            <div class="app-result"><span>FOCUS</span><strong>Stability & speed</strong></div>
-          </article>
-
-          <article class="app-card accent-lime reveal" data-category="field">
-            <div class="app-number">05</div>
-            <div class="app-meta"><span>TRACKING · ATTENDANCE</span><span>PRODUCTION</span></div>
-            <div class="app-brand"><img src="assets/app-logos/trackn.png" alt="TrackN logo" /></div>
-            <h3>TrackN</h3>
-            <p>A real-time field workforce tracking app that improves team visibility, safety, productivity and accountability during outdoor operations.</p>
-            <a class="project-link" href="https://www.epicsyst.com/track-details.php" target="_blank" rel="noopener noreferrer" aria-label="View the official TrackN project page">View official project <span aria-hidden="true">↗</span></a>
-            <ul class="tech-list"><li>GPS</li><li>Background service</li><li>Camera</li><li>Firebase</li></ul>
-            <div class="app-result"><span>ROLE</span><strong>Developer + Product Owner</strong></div>
-          </article>
-
-          <article class="app-card accent-violet reveal" data-category="field">
-            <div class="app-number">06</div>
-            <div class="app-meta"><span>SERVICES · WORKFORCE</span><span>MOBILE</span></div>
-            <div class="app-brand app-brand-dark app-brand-arzaq"><img src="assets/app-logos/arzaq.png" alt="Arzaq logo" /></div>
-            <h3>Arzaq</h3>
-            <p>A field-services platform for service requests, company profiles, credit and transfer histories, location selection and operational notifications.</p>
-            <ul class="tech-list"><li>BLoC</li><li>Maps</li><li>Media uploads</li><li>Firebase</li></ul>
-            <div class="app-result"><span>DOMAIN</span><strong>Field operations</strong></div>
-          </article>
-
-          <article class="app-card accent-blue reveal" data-category="enterprise">
-            <div class="app-number">07</div>
-            <div class="app-meta"><span>INSURTECH · PAYMENTS</span><span>PRODUCTION</span></div>
-            <div class="app-brand app-brand-dark app-brand-aljazira"><img src="assets/app-logos/aljazira-takaful.svg" alt="Aljazira Takaful logo" /></div>
-            <h3>Aljazira Takaful</h3>
-            <p>An end-to-end digital insurance platform covering motor, travel, visit-visa and medical-malpractice journeys with KYC, OTP, premium calculation, payments and policy documents.</p>
-            <ul class="tech-list"><li>Riverpod</li><li>NearPay</li><li>REST APIs</li><li>PDF & localization</li></ul>
-            <div class="app-result"><span>FOCUS</span><strong>Digital policy journeys</strong></div>
-          </article>
-
-          <article class="app-card accent-violet reveal" data-category="enterprise">
-            <div class="app-number">08</div>
-            <div class="app-meta"><span>VISITORS · QR ACCESS</span><span>PRODUCTION</span></div>
-            <div class="app-brand"><img src="assets/app-logos/avms.png" alt="AVMS logo" /></div>
-            <h3>AVMS</h3>
-            <p>An automated visitor management system for creating, tracking and cancelling invitations with QR access, visit history and dashboard insights.</p>
-            <ul class="tech-list"><li>Clean Architecture</li><li>QR invitations</li><li>Dashboards</li><li>Dio</li></ul>
-            <div class="app-result"><span>DOMAIN</span><strong>Secure visitor operations</strong></div>
-          </article>
-
-          <article class="app-card accent-orange reveal" data-category="enterprise">
-            <div class="app-number">09</div>
-            <div class="app-meta"><span>CRM · CATALOG</span><span>2026</span></div>
-            <div class="app-brand"><img src="assets/app-logos/crm-nt.png" alt="Freego Master CRM logo" /></div>
-            <h3>CRMNT / Freego</h3>
-            <p>A business companion for searchable item catalogues, category filters, detailed records, notification history and resilient local caching.</p>
-            <ul class="tech-list"><li>BLoC</li><li>Dio</li><li>SQLite</li><li>Push notifications</li></ul>
-            <div class="app-result"><span>DOMAIN</span><strong>Business operations</strong></div>
-          </article>
-
-          <article class="app-card accent-lime reveal" data-category="enterprise">
-            <div class="app-number">10</div>
-            <div class="app-meta"><span>REWARDS · CASHBACK</span><span>PRODUCTION</span></div>
-            <div class="app-brand app-brand-dark app-brand-total"><img src="assets/app-logos/totalenergies.png" alt="TotalEnergies logo" /></div>
-            <h3>TotalEnergies Gift</h3>
-            <p>A corporate rewards experience combining secure account flows, cashback, gamified gift redemption and synchronized production data.</p>
-            <ul class="tech-list"><li>Secure APIs</li><li>Cashback</li><li>Gamification</li><li>Crashlytics</li></ul>
-            <div class="app-result"><span>FOCUS</span><strong>Reward engagement</strong></div>
-          </article>
-
-          <article class="app-card accent-violet reveal" data-category="academic">
-            <div class="app-number">11</div>
-            <div class="app-meta"><span>ACADEMIC · HOTEL BOOKING</span><span>LEARNING BUILD</span></div>
-            <div class="app-brand app-brand-travinia"><img src="assets/app-logos/travinia.png" alt="Travinia logo" /></div>
-            <h3>Travinia</h3>
-            <p>A hotel discovery and booking app with authentication, deals, ratings, maps, geolocation, booking history and multilingual UI.</p>
-            <ul class="tech-list"><li>BLoC</li><li>Dio</li><li>Maps & GPS</li><li>Localization</li></ul>
-            <div class="app-result"><span>LEARNING</span><strong>Scalable booking flows</strong></div>
-          </article>
-
-          <article class="app-card accent-blue reveal" data-category="academic">
-            <div class="app-number">12</div>
-            <div class="app-meta"><span>ACADEMIC · WEATHER</span><span>LEARNING BUILD</span></div>
-            <div class="app-brand app-brand-dark app-brand-taqs"><img src="assets/app-logos/taqs.png" alt="TaQs weather app logo in white" /></div>
-            <h3>TaQs</h3>
-            <p>A location-aware weather app delivering current conditions and multi-day forecasts with permissions, connectivity handling and cached preferences.</p>
-            <ul class="tech-list"><li>REST API</li><li>Geolocation</li><li>BLoC</li><li>Forecast data</li></ul>
-            <div class="app-result"><span>LEARNING</span><strong>Live data experiences</strong></div>
-          </article>
-
-          <article class="app-card accent-orange reveal" data-category="academic">
-            <div class="app-number">13</div>
-            <div class="app-meta"><span>ACADEMIC · SOCIAL</span><span>LEARNING BUILD</span></div>
-            <div class="app-brand app-brand-twasol"><img src="assets/app-logos/twasol.png" alt="Twasol logo" /></div>
-            <h3>Twasol</h3>
-            <p>A social platform with account management, posts, comments, likes, user search, real-time chat and media uploads.</p>
-            <ul class="tech-list"><li>Firebase Auth</li><li>Firestore</li><li>Storage</li><li>Messaging</li></ul>
-            <div class="app-result"><span>LEARNING</span><strong>Social product architecture</strong></div>
-          </article>
-
-          <article class="app-card accent-lime reveal" data-category="academic">
-            <div class="app-number">14</div>
-            <div class="app-meta"><span>ACADEMIC · EDUCATION</span><span>LEARNING BUILD</span></div>
-            <div class="app-brand app-brand-compact"><img src="assets/app-logos/mcq.png" alt="MCQ quiz app logo" /></div>
-            <h3>MCQ</h3>
-            <p>A structured quiz app with authentication, question sets, progress feedback, scoring and bilingual interface foundations.</p>
-            <ul class="tech-list"><li>Flutter BLoC</li><li>Firebase</li><li>Scoring</li><li>Localization</li></ul>
-            <div class="app-result"><span>LEARNING</span><strong>Interactive education UX</strong></div>
+          <article class="case-study" id="trackn">
+            <div class="case-visual case-visual-trackn">
+              <div class="case-logo case-logo-light"><img src="assets/app-logos/trackn.png" alt="" loading="lazy" decoding="async" /></div>
+            </div>
+            <div class="case-copy">
+              <p class="eyebrow">Field operations · Location &amp; attendance</p>
+              <h3>TrackN</h3>
+              <p>A workforce app for tracking and attendance. Employees needed to record and verify attendance while moving between locations with changing network coverage.</p>
+              <p>I built GPS geofencing, background location, and camera verification. I also added offline attendance records and synchronization with Firebase-backed operational data.</p>
+              <ul class="tech-list" aria-label="Technologies"><li>Flutter</li><li>GPS &amp; geofencing</li><li>Camera</li><li>Firebase</li></ul>
+              <a class="text-link" href="https://www.epicsyst.com/products/trackn" target="_blank" rel="noopener noreferrer">View TrackN</a>
+            </div>
           </article>
         </div>
+
+        <div class="additional-work">
+          <h3>More production work</h3>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-logo"><img src="assets/app-logos/aljazira-takaful.svg" alt="" loading="lazy" decoding="async" /></div>
+              <h4>Aljazira Takaful</h4>
+              <p>I implemented insurance flows for identity verification, premium calculation, payment, and policy document generation.</p>
+            </article>
+            <article class="project-card">
+              <div class="project-logo"><img src="assets/app-logos/talabaty.png" alt="" loading="lazy" decoding="async" /></div>
+              <h4>Talabaty</h4>
+              <p>I contributed ordering, checkout, payments, and delivery tracking across food, grocery, pharmacy, and parcel services.</p>
+            </article>
+          </div>
+        </div>
+
+        <details class="project-archive">
+          <summary>Browse more projects and learning builds <span class="disclosure-icon" aria-hidden="true"></span></summary>
+          <div class="archive-content">
+            <div class="filter-bar" role="group" aria-label="Filter additional projects" hidden>
+              <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All projects</button>
+              <button class="filter-button" type="button" data-filter="field" aria-pressed="false">Field operations</button>
+              <button class="filter-button" type="button" data-filter="enterprise" aria-pressed="false">Enterprise</button>
+              <button class="filter-button" type="button" data-filter="academic" aria-pressed="false">Learning builds</button>
+            </div>
+            <p class="sr-only" id="archive-status" role="status"></p>
+            <div class="archive-grid">
+              <article class="archive-card" data-category="field">
+                <div class="archive-logo archive-logo-dark"><img src="assets/app-logos/arzaq.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>Arzaq</h3><p>Field service requests, company profiles, credit histories, and location selection.</p></div>
+              </article>
+              <article class="archive-card" data-category="enterprise">
+                <div class="archive-logo"><img src="assets/app-logos/avms.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>AVMS</h3><p>Visitor management with QR invitations, visit history, and dashboard insights.</p></div>
+              </article>
+              <article class="archive-card" data-category="enterprise">
+                <div class="archive-logo"><img src="assets/app-logos/crm-nt.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>CRMNT / Freego</h3><p>A searchable business catalogue with category filters, notifications, and local caching.</p></div>
+              </article>
+              <article class="archive-card" data-category="enterprise">
+                <div class="archive-logo archive-logo-dark"><img src="assets/app-logos/totalenergies.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>TotalEnergies Gift</h3><p>Corporate rewards with secure account flows, cashback, and gift redemption.</p></div>
+              </article>
+              <article class="archive-card" data-category="academic">
+                <div class="archive-logo"><img src="assets/app-logos/travinia.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>Travinia</h3><p>A hotel discovery and booking build with maps, ratings, and multilingual UI.</p></div>
+              </article>
+              <article class="archive-card" data-category="academic">
+                <div class="archive-logo archive-logo-dark"><img src="assets/app-logos/taqs.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>TaQs</h3><p>A location-aware forecast app with permission handling and cached preferences.</p></div>
+              </article>
+              <article class="archive-card" data-category="academic">
+                <div class="archive-logo"><img src="assets/app-logos/twasol.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>Twasol</h3><p>A social platform with profiles, posts, comments, media uploads, and real-time chat.</p></div>
+              </article>
+              <article class="archive-card" data-category="academic">
+                <div class="archive-logo"><img src="assets/app-logos/mcq.png" alt="" loading="lazy" decoding="async" /></div>
+                <div><h3>MCQ</h3><p>A quiz app with authentication, scoring, progress feedback, and bilingual UI.</p></div>
+              </article>
+            </div>
+          </div>
+        </details>
       </section>
 
-      <section class="experience-section" id="experience">
-        <div class="shell">
-          <header class="section-heading section-heading-dark reveal">
-            <div class="section-label"><span>02</span> EXPERIENCE</div>
-            <h2>Experience<br /><em>that ships.</em></h2>
-            <p>A focused progression from Flutter foundations to ownership of production systems across Egypt and Saudi Arabia.</p>
+      <section class="experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="shell experience-layout">
+          <header class="section-heading">
+            <h2 id="experience-title">Experience</h2>
           </header>
 
-          <div class="timeline">
-            <article class="timeline-item reveal">
-              <span class="timeline-index">01</span><p class="timeline-date">JAN 2026—NOW</p>
-              <div><h3>Flutter Developer</h3><p><a class="company-link" href="https://www.epicsyst.com/" target="_blank" rel="noopener noreferrer">Epic Systems <span aria-hidden="true">↗</span></a></p></div>
-              <p class="timeline-copy">Building and evolving production Flutter applications from Zamalek, Cairo.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <span class="timeline-index">02</span><p class="timeline-date">FEB—DEC 2025</p>
-              <div><h3>Flutter Developer</h3><p><a class="company-link" href="https://3d-sys.com/" target="_blank" rel="noopener noreferrer">3D Systems Company <span aria-hidden="true">↗</span></a></p></div>
-              <p class="timeline-copy">Shipped Android and Windows kiosk systems with hardware, payment and offline integrations.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <span class="timeline-index">03</span><p class="timeline-date">AUG 2024—JAN 2025</p>
-              <div><h3>Flutter Developer</h3><p>S&amp;M Digital Solution</p></div>
-              <p class="timeline-copy">Delivered commerce and delivery flows for a high-traffic Saudi platform.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <span class="timeline-index">04</span><p class="timeline-date">NOV 2022—AUG 2024</p>
-              <div><h3>Flutter Developer</h3><p><a class="company-link" href="https://www.epicsyst.com/" target="_blank" rel="noopener noreferrer">Epic Systems <span aria-hidden="true">↗</span></a></p></div>
-              <p class="timeline-copy">Built mobile products across POS, tracking, attendance and corporate rewards.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <span class="timeline-index">05</span><p class="timeline-date">JUN—OCT 2022</p>
-              <div><h3>Flutter Mobile Intern</h3><p>Algoriza</p></div>
-              <p class="timeline-copy">Practiced BLoC, API integration, Firebase and scalable application structure.</p>
-            </article>
-          </div>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <p class="timeline-date"><time datetime="2026-01">Jan 2026</time> – Present</p>
+              <div>
+                <h3>Flutter Developer</h3>
+                <a class="text-link" href="https://www.epicsyst.com/" target="_blank" rel="noopener noreferrer">Epic Systems</a>
+                <p>Building and maintaining production Flutter applications in Cairo.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-date"><time datetime="2025-02">Feb</time> – <time datetime="2025-12">Dec 2025</time></p>
+              <div>
+                <h3>Flutter Developer</h3>
+                <a class="text-link" href="https://3d-sys.com/" target="_blank" rel="noopener noreferrer">3D Systems Company</a>
+                <p>Shipped Android and Windows kiosk software with offline sales, payments, and hardware integrations.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-date"><time datetime="2024-08">Aug 2024</time> – <time datetime="2025-01">Jan 2025</time></p>
+              <div>
+                <h3>Flutter Developer</h3>
+                <p class="timeline-employer">S&amp;M Digital Solution</p>
+                <p>Delivered ordering and delivery flows for a multi-vendor commerce platform in Saudi Arabia.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-date"><time datetime="2022-11">Nov 2022</time> – <time datetime="2024-08">Aug 2024</time></p>
+              <div>
+                <h3>Flutter Developer</h3>
+                <a class="text-link" href="https://www.epicsyst.com/" target="_blank" rel="noopener noreferrer">Epic Systems</a>
+                <p>Built mobile features for sales, workforce attendance, and corporate rewards.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-date"><time datetime="2022-06">Jun</time> – <time datetime="2022-10">Oct 2022</time></p>
+              <div>
+                <h3>Flutter Mobile Intern</h3>
+                <p class="timeline-employer">Algoriza</p>
+                <p>Worked with BLoC, REST APIs, Firebase, and modular application structure.</p>
+              </div>
+            </li>
+          </ol>
         </div>
       </section>
 
-      <section class="stack-section shell" id="stack">
-        <header class="section-heading reveal">
-          <div class="section-label"><span>03</span> CAPABILITIES</div>
-          <h2>From architecture<br /><em>to release.</em></h2>
-          <p>The engineering practices I use to move a product from the first technical decision to a dependable release.</p>
+      <section class="skills-section shell" id="stack" aria-labelledby="skills-title">
+        <header class="section-heading">
+          <h2 id="skills-title">Technical skills</h2>
         </header>
-
-        <div class="stack-grid">
-          <article class="stack-card reveal"><span>01 / STRUCTURE</span><h3>Architecture</h3><p>Clean Architecture · SOLID · Modularization · Dependency Injection · get_it · Injectable</p></article>
-          <article class="stack-card reveal"><span>02 / BEHAVIOR</span><h3>State</h3><p>BLoC · Cubit · Provider · GetX · Rebuild reduction · Performance tuning</p></article>
-          <article class="stack-card reveal"><span>03 / DATA</span><h3>Integration</h3><p>REST · Dio · Retrofit · Interceptors · Caching · Pagination · Error handling</p></article>
-          <article class="stack-card reveal"><span>04 / RESILIENCE</span><h3>Storage</h3><p>Isar · SQLite · SharedPreferences · Offline-first queues · Conflict resolution</p></article>
-          <article class="stack-card reveal"><span>05 / PLATFORM</span><h3>Device</h3><p>Android · Windows · Kiosk SDKs · Sensors · Thermal printers · GPS · Geofencing</p></article>
-          <article class="stack-card reveal"><span>06 / RELEASE</span><h3>Delivery</h3><p>Flutter Flavors · GitHub Actions · Fastlane · Firebase App Distribution · Git</p></article>
+        <div class="skills-grid">
+          <article class="skill">
+            <h3>Architecture &amp; state</h3>
+            <p>Flutter, Dart, Clean Architecture, modularization, dependency injection, BLoC, Cubit, GetX, and Riverpod.</p>
+          </article>
+          <article class="skill">
+            <h3>APIs &amp; offline data</h3>
+            <p>REST, Dio, Retrofit, Firebase, SQLite, Isar, caching, background synchronization, and offline queues.</p>
+          </article>
+          <article class="skill">
+            <h3>Hardware &amp; payments</h3>
+            <p>Android and Windows kiosks, NearPay, thermal printers, barcode scanners, sensors, and GPS geofencing.</p>
+          </article>
+          <article class="skill">
+            <h3>Release tooling</h3>
+            <p>Flutter flavors, GitHub Actions, Fastlane, Firebase App Distribution, Crashlytics, and Git.</p>
+          </article>
         </div>
 
-        <div class="education-strip reveal">
-          <div><span>EDUCATION</span><strong>2017—2021</strong></div>
-          <div><h3>B.Sc. Computer Science</h3><p>Faculty of Computers &amp; Informatics · Zagazig University</p></div>
-          <div><span>GRADUATION PROJECT</span><strong>Excellent grade</strong></div>
+        <div class="education">
+          <h3>Education</h3>
+          <p><strong>B.Sc. in Computer Science</strong> · Zagazig University · 2017–2021</p>
         </div>
       </section>
 
-      <section class="contact-section" id="contact">
-        <div class="shell contact-inner reveal">
-          <p>AVAILABLE FOR THE RIGHT FLUTTER OPPORTUNITY</p>
-          <h2>Let&apos;s build something<br /><em>people can depend on.</em></h2>
-          <a class="contact-email" href="mailto:amrrNaserr@gmail.com">amrrNaserr@gmail.com <span>↗</span></a>
-          <div class="social-links">
-            <a href="https://www.linkedin.com/in/amrnaser" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            <a href="https://github.com/amrNaser99" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="tel:+201554931758">+20 155 493 1758</a>
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="shell contact-layout">
+          <div>
+            <h2 id="contact-title">Let’s talk.</h2>
+            <p>Get in touch about Flutter roles or projects.</p>
+          </div>
+          <div class="contact-links">
+            <a class="button button-primary" href="mailto:amrrNaserr@gmail.com">Email me</a>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/amrnaser" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/amrNaser99" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="tel:+201554931758">Phone</a>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer shell">
-      <span>AMR NASSER EL-SAYED © <b id="current-year">2026</b></span>
-      <span>FLUTTER ENGINEER · CAIRO</span>
-      <a href="#top">BACK TO TOP ↑</a>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>© <span id="current-year">2026</span> Amr Nasser El-Sayed</p>
+        <a href="#top">Back to top</a>
+      </div>
     </footer>
   </body>
 </html>
