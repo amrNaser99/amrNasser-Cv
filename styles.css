@@ -116,15 +116,14 @@ button {
 }
 
 .brand-monogram {
-  display: grid;
-  width: 2.45rem;
-  aspect-ratio: 1;
-  place-items: center;
+  flex: none;
+  width: 2.75rem;
+  height: 2.45rem;
+  padding: 0.25rem;
   border: 1px solid #76534e;
-  border-radius: 50%;
-  color: var(--bronze);
-  font: 0.925rem/1 var(--display);
-  letter-spacing: -0.04em;
+  border-radius: 0.65rem;
+  background: var(--wine);
+  object-fit: contain;
 }
 
 #primary-nav {
