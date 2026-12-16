@@ -27,6 +27,7 @@
 
         <nav id="primary-nav" aria-label="Primary navigation">
           <a href="#apps">Work</a>
+          <a href="#guides">Guides</a>
           <a href="#experience">Experience</a>
           <a href="#stack">Skills</a>
           <a class="header-contact" href="#contact">Contact</a>
@@ -186,6 +187,82 @@
             </div>
           </div>
         </details>
+      </section>
+
+      <section class="guides-section shell" id="guides" aria-labelledby="guides-title">
+        <header class="section-heading">
+          <h2 id="guides-title">Guides &amp; videos</h2>
+          <p>Short explainers from my own work: receipt printing in Flutter, debugging, and the tools I keep open in the app.</p>
+        </header>
+
+        <article class="guide-video">
+          <div class="video-frame">
+            <video
+              width="1080"
+              height="1920"
+              poster="assets/guides/debugging-devtools-poster.jpg"
+              controls
+              preload="none"
+              playsinline
+            >
+              <source src="assets/guides/debugging-devtools.mp4" type="video/mp4" />
+              Your browser can’t play this video. <a href="assets/guides/debugging-devtools.mp4">Open it directly</a>.
+            </video>
+          </div>
+          <div class="guide-video-copy">
+            <p class="eyebrow">Video · 50 seconds · Arabic</p>
+            <h3>Debugging is a skill</h3>
+            <p>Why printing to the console stops working once the log fills up, and what an in-app developer tools panel shows instead: the network log, an environment switch from production to staging, and the response body of a request.</p>
+            <ul class="tech-list" aria-label="Topics"><li>Network log</li><li>Environments</li><li>Response body</li></ul>
+          </div>
+        </article>
+
+        <article class="guide-download">
+          <img class="guide-cover" src="assets/guides/flutter-advanced-devtools-cover.jpg" width="560" height="700" alt="Cover page of the flutter_advanced_devtools guide" loading="lazy" decoding="async" />
+          <div class="guide-download-copy">
+            <p class="eyebrow">Guide · PDF · 8 pages · Arabic</p>
+            <h3 class="arabic arabic-title" lang="ar" dir="rtl">يظل تطبع في الكونسول. بقى عندك devtools جوه التطبيق.</h3>
+            <p>An eight-page guide to flutter_advanced_devtools: the network logger, the environment switcher, and the performance monitor, with the setup steps and the notes on what stays off in release builds.</p>
+            <div class="guide-actions">
+              <a class="button button-primary" href="assets/guides/flutter-advanced-devtools-guide.pdf" target="_blank" rel="noopener">Open the guide</a>
+              <a class="button button-secondary" href="assets/guides/flutter-advanced-devtools-guide.pdf" download>Download PDF</a>
+              <span class="guide-meta">1 MB</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="guide-grid">
+          <article class="guide-card">
+            <p class="eyebrow">LinkedIn post · Part 1</p>
+            <h3>Bluetooth receipt printers</h3>
+            <p class="arabic" lang="ar" dir="rtl">تكملة لبوست الطباعة في Flutter، وهنا الطريقة الأولى: البلوتوث.</p>
+            <p>Why the receipt builder and the Bluetooth connection belong in two separate functions, using esc_pos_utils_plus for the bytes and print_bluetooth_thermal for the link.</p>
+            <a class="text-link card-link" href="https://www.linkedin.com/feed/update/urn:li:share:7533450556263272449/" target="_blank" rel="noopener noreferrer">Read the post on LinkedIn</a>
+          </article>
+
+          <article class="guide-card">
+            <p class="eyebrow">LinkedIn post · Part 2</p>
+            <h3>Wi-Fi receipt printers</h3>
+            <p class="arabic" lang="ar" dir="rtl">تكملة لبوست الطباعة في Flutter، وهنا الطريقة التانية: الواي فاي.</p>
+            <p>Sending the same ESC/POS bytes to a network printer over a plain dart:io socket on port 9100, with no package for the transport.</p>
+            <a class="text-link card-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7534527043028471808/" target="_blank" rel="noopener noreferrer">Read the post on LinkedIn</a>
+          </article>
+
+          <article class="guide-card">
+            <p class="eyebrow">LinkedIn post · Part 3</p>
+            <h3>USB and serial printers</h3>
+            <p class="arabic" lang="ar" dir="rtl">تكملة لبوست الطباعة في Flutter، وهنا الطريقة الأخيرة: الكابل.</p>
+            <p>Printers that show up as a USB-serial device on kiosk machines: opening the port and writing the bytes, with usb_serial on Android and flutter_libserialport elsewhere.</p>
+            <a class="text-link card-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7536036879410941953/" target="_blank" rel="noopener noreferrer">Read the post on LinkedIn</a>
+          </article>
+
+          <article class="guide-card">
+            <p class="eyebrow">Code · GitHub Gist</p>
+            <h3>USB and serial printing example</h3>
+            <p>The Dart file from part 3: listing the attached devices, opening the port, sending the ESC/POS bytes in chunks, and closing the connection.</p>
+            <a class="text-link card-link" href="https://gist.github.com/amrNaser99/744535ac633e16dca43b5ae79626748d" target="_blank" rel="noopener noreferrer">Open the gist</a>
+          </article>
+        </div>
       </section>
 
       <section class="experience-section" id="experience" aria-labelledby="experience-title">

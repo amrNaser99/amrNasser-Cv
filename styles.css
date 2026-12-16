@@ -763,3 +763,142 @@ h2 {
     transition: none;
   }
 }
+
+/* Guides and videos */
+.guide-video {
+  display: grid;
+  grid-template-columns: minmax(0, 0.52fr) minmax(0, 1.48fr);
+  align-items: center;
+  gap: clamp(1.35rem, 3.5vw, 2.75rem);
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: var(--surface);
+}
+
+.video-frame {
+  width: min(100%, 17rem);
+  justify-self: center;
+  overflow: hidden;
+  border: 1px solid #6d4e50;
+  border-radius: 0.45rem;
+  background: #0f0b0d;
+  box-shadow: 0 1rem 2.5rem #12090e66;
+}
+
+.video-frame video {
+  width: 100%;
+  height: auto;
+}
+
+.guide-video-copy h3,
+.guide-download h3 {
+  margin-block: 0.45rem 0.85rem;
+  font: 400 clamp(1.75rem, 2.6vw, 2.5rem)/1.06 var(--display);
+  letter-spacing: -0.036em;
+}
+
+.guide-video-copy p:not(.eyebrow),
+.guide-download-copy p:not(.eyebrow),
+.guide-card p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+.guide-download {
+  display: grid;
+  grid-template-columns: minmax(0, 0.34fr) minmax(0, 1.66fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 1.15rem;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: var(--surface);
+}
+
+.guide-cover {
+  width: min(100%, 12.5rem);
+  height: auto;
+  justify-self: center;
+  border: 1px solid #6d4e50;
+  border-radius: 0.35rem;
+  box-shadow: 0 0.8rem 2.25rem #12090e4d;
+}
+
+.guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1.25rem;
+}
+
+.guide-meta {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.15rem;
+}
+
+.guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: clamp(1.05rem, 2.5vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: var(--surface);
+}
+
+.guide-card h3 {
+  margin-bottom: 0.15rem;
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+
+.arabic {
+  color: var(--paper);
+  font-family: "Segoe UI", "Noto Naskh Arabic", "Noto Sans Arabic", "Traditional Arabic", Tahoma, system-ui, sans-serif;
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.guide-card .arabic,
+.guide-download .arabic-title {
+  padding-inline-start: 0.85rem;
+  border-inline-start: 2px solid #6d4e50;
+}
+
+.guide-download .arabic-title {
+  margin-bottom: 0.85rem;
+  font-size: clamp(1.4rem, 2.3vw, 1.95rem);
+  font-weight: 650;
+  line-height: 1.6;
+}
+
+.card-link {
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+
+@media (max-width: 53.75rem) {
+  .guide-video,
+  .guide-download {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 42.5rem) {
+  .guide-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .video-frame {
+    width: min(100%, 15rem);
+  }
+}
